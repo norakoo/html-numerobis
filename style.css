@@ -1,12 +1,21 @@
 h1 {
     color: #213c54;
     text-align: center;
-    font-family: Helvetica;
 }
 
 #devise {
     text-align: center;
     font-style: italic;
+}
+
+body {
+    font-family: Helvetica, sans-serif;
+}
+
+.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .description {
@@ -24,6 +33,12 @@ h1 {
 .description img {
     border: 1px solid #8396a8;
     border-radius: 2%;
+}
+
+nav a {
+    color: #1565c0;
+    text-decoration: none;
+    font-size: large;
 }
 
 .box {
