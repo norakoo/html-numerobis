@@ -1,0 +1,35 @@
+h1 {
+    color: #213c54;
+    text-align: center;
+    font-family: Helvetica;
+}
+
+#devise {
+    text-align: center;
+    font-style: italic;
+}
+
+.description {
+    text-align: center;
+    background-color: #eac194;
+    border: 2px solid #8396a8;
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.description img {
+    border: 1px solid #8396a8;
+    border-radius: 2%;
+}
+
+.box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
